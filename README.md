@@ -1,4 +1,37 @@
-Audio Profile (The Persona):
+I am the bride in the videos listed below. They were posted on the public Instagram account @ektamakeovers9 without my consent.
+
+Setting: The videos were recorded on 20 nov 2026 at kishor baug, shetiya nagar, ghatkoper west while I was getting my wedding makeup done. This was a private, personal setting, and I was getting ready for my wedding. I did not expect these moments to be shared publicly.
+
+Where I appear: I am the main subject of each video, wearing a red bridal outfit . My face is clearly visible throughout.
+
+Video 1 ([URL]): I am visible first to last
+Video 2 ([URL]): I am visible first to last
+
+Why this violates my privacy: I told the makeup artist before and/or during the session that I did not want any videos or photos of me posted online. She recorded the videos for the service but posted them publicly on Instagram without my permission, and she has refused to remove them after I asked. The videos show me in a private setting and identify me to anyone who sees them. I am requesting that Instagram remove all of these videos.
+
+I have attached screenshots showing myself in the videos. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+================Audio Profile (The Persona):
 
 "You are a friendly, confident, and highly trusted American female home improvement expert in your early 30s. You speak with a warm, reassuring, and professional tone that immediately puts homeowners at ease."
 
